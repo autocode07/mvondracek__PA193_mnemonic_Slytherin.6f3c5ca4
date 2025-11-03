@@ -71,7 +71,7 @@ def cli_entry_point():
         logger.warning('received KeyboardInterrupt, stopping')
         sys.exit(ExitCode.KEYBOARD_INTERRUPT.value)
     except Exception as e:
-        logger.critical(str(e) + ' ' + saferepr(e))
+        logger.critical(' ' + str(e) + saferepr(e))
         print(str(e), file=sys.stderr)
         sys.exit(ExitCode.UNKNOWN_FAILURE.value)
     else:
